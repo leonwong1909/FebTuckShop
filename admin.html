@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>二月小卖部 - 管理页面</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <img src="avatar.jpg" alt="店主头像" class="avatar">
+                <h1>二月小卖部 - 管理页面</h1>
+            </div>
+        </header>
+        
+        <div class="controls">
+            <div class="control-group">
+                <label for="columns">每行显示数量:</label>
+                <select id="columns">
+                    <option value="2">2个</option>
+                    <option value="3" selected>3个</option>
+                    <option value="4">4个</option>
+                    <option value="5">5个</option>
+                </select>
+                <button id="save-layout">保存布局</button>
+            </div>
+            
+            <div class="control-group">
+                <button id="add-recipe">添加商品</button>
+                <button id="edit-mode">编辑模式</button>
+                <a href="index.html" class="admin-link">返回展示页</a>
+            </div>
+        </div>
+
+        <div class="recipes-grid" id="recipes-grid">
+            <!-- 商品将在这里动态生成 -->
+        </div>
+
+        <!-- 添加/编辑商品的模态框 -->
+        <div id="recipe-modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2 id="modal-title">添加商品</h2>
+                <form id="recipe-form">
+                    <div class="form-group">
+                        <label for="recipe-name">商品名称:</label>
+                        <input type="text" id="recipe-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="recipe-price">售价 (¥):</label>
+                        <input type="number" id="recipe-price" step="0.01" min="0" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="recipe-stock">库存:</label>
+                        <input type="number" id="recipe-stock" min="0" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="recipe-image">图片URL (可选):</label>
+                        <input type="url" id="recipe-image" placeholder="https://example.com/image.jpg">
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit">保存</button>
+                        <button type="button" id="cancel-edit">取消</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>
