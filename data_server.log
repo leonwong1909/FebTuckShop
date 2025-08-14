@@ -1,0 +1,11 @@
+172.96.198.254 - - [14/Aug/2025 09:40:13] code 501, message Unsupported method ('GET')
+172.96.198.254 - - [14/Aug/2025 09:40:13] "GET / HTTP/1.1" 501 -
+172.96.198.254 - - [14/Aug/2025 09:40:14] code 501, message Unsupported method ('GET')
+172.96.198.254 - - [14/Aug/2025 09:40:14] "GET /favicon.ico HTTP/1.1" 501 -
+172.96.198.254 - - [14/Aug/2025 09:40:26] code 501, message Unsupported method ('GET')
+172.96.198.254 - - [14/Aug/2025 09:40:26] "GET / HTTP/1.1" 501 -
+172.96.198.254 - - [14/Aug/2025 09:40:27] code 501, message Unsupported method ('GET')
+172.96.198.254 - - [14/Aug/2025 09:40:27] "GET /favicon.ico HTTP/1.1" 501 -
+127.0.0.1 - - [14/Aug/2025 10:03:33] "POST /save-data HTTP/1.1" 200 -
+172.96.198.254 - - [14/Aug/2025 10:22:07] "OPTIONS /save-data HTTP/1.1" 200 -
+172.96.198.254 - - [14/Aug/2025 10:22:09] "POST /save-data HTTP/1.1" 200 -
